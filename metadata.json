@@ -1,0 +1,5 @@
+{
+  "name": "Tinkal Fashion Designer",
+  "description": "A web application that allows users to generate unique and novel clothing designs using text prompts powered by generative AI. Describe your vision, and the AI will create a visual representation for you.",
+  "requestFramePermissions": []
+}
